@@ -17,11 +17,11 @@ class FavoritePlacesApp extends StatelessWidget {
       theme: ThemeData(
         scaffoldBackgroundColor: Colors.white,
         colorScheme: ColorScheme.fromSeed(
-          seedColor: Colors.yellow.shade700, // 🌕 couleur principale
+          seedColor: Colors.yellow.shade700, //
         ),
         appBarTheme: const AppBarTheme(
-          backgroundColor: Colors.amber, // 🌕 fond jaune
-          foregroundColor: Colors.white, // ✨ texte + icônes blancs
+          backgroundColor: Colors.amber,
+          foregroundColor: Colors.white,
           titleTextStyle: TextStyle(
             color: Colors.white,
             fontSize: 22,

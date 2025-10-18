@@ -16,16 +16,15 @@ class PlaceDetailScreen extends StatelessWidget {
       ),
       body: Center(
         child: InteractiveViewer(
-          // ✅ Permet de zoomer et déplacer l’image si besoin
           child: Image.file(
             place.image,
-            fit: BoxFit.contain, // ✅ Affiche l’image dans sa taille d’origine
+            fit: BoxFit.contain,
             width: double.infinity,
             height: double.infinity,
           ),
         ),
       ),
-      backgroundColor: Colors.black, // ✅ Fond noir pour bien mettre l’image en valeur
+      backgroundColor: Colors.black, //
     );
   }
 }

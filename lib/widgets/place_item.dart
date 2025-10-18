@@ -26,7 +26,7 @@ class PlaceItem extends StatelessWidget {
         ),
         title: Text(place.title),
         subtitle: Text(place.description),
-        onTap: () => _selectPlace(context), // ✅ Rend la carte cliquable
+        onTap: () => _selectPlace(context), //
       ),
     );
   }
